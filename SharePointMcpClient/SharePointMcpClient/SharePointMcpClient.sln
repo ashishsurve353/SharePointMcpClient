@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "scr", "scr", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SharePointMcp.ConsoleRunner", "SharePointMcp.ConsoleRunner\SharePointMcp.ConsoleRunner.csproj", "{A25A17C0-CDB1-8184-919C-7DF5239C89DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A25A17C0-CDB1-8184-919C-7DF5239C89DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A25A17C0-CDB1-8184-919C-7DF5239C89DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A25A17C0-CDB1-8184-919C-7DF5239C89DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A25A17C0-CDB1-8184-919C-7DF5239C89DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A25A17C0-CDB1-8184-919C-7DF5239C89DB} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CE79059A-904D-4348-BD6F-30E6E6B2FFEE}
+	EndGlobalSection
+EndGlobal
